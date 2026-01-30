@@ -1,195 +1,170 @@
-<h2>🎓 College Performance & Student Success Dashboard </h2>
+<h2>🎓 College Performance & Student Success Dashboard</h2>
 
-<h3>Power BI | Data Analytics Portfolio Project.</h3>
+<h3>Power BI | Data Analytics Portfolio Project</h3>
 
 <img src="dashboard/Overview.png" width="800">
 
 <h3>📌 Project Overview</h3>
 
-This project presents an end-to-end data analytics and Power BI reporting solution for analysing student success at a fictional institution, Robin’s Rise College, using synthetic data provided by Cenit College.
+This project presents an end-to-end data analytics and Power BI reporting solution analysing student success at a fictional institution, <strong>Robin’s Rise College</strong>, using synthetic data provided by Cenit College.
 
-The dashboard is designed to support academic leadership and operational decision-making by providing visibility into student performance, attendance, withdrawals, and completions. It follows a structured data storytelling approach, progressing from a high-level overview to diagnostic analysis and actionable recommendations.
+The dashboard is designed to support academic leadership and operational decision-making by providing visibility into student performance, attendance, withdrawals, and completions. The analysis follows a structured data storytelling approach, progressing from a high-level executive overview to diagnostic analysis and actionable, data-backed recommendations.
 
+---
 
 <h3>🎯 Project Objectives</h3>
 
-Provide an executive-level snapshot of student success and outcomes
+<ul>
+  <li>Provide an executive-level snapshot of student success and academic outcomes</li>
+  <li>Identify trends and year-on-year changes in performance and attendance</li>
+  <li>Understand key drivers behind withdrawals and completions</li>
+  <li>Highlight risk areas alongside stable or high-performing subjects</li>
+  <li>Demonstrate practical Power BI skills in data modelling, DAX, and business-focused reporting</li>
+</ul>
 
-Identify trends and changes in performance and attendance over time
-
-Understand drivers behind withdrawals and completions
-
-Highlight risk areas and stable performers
-
-Demonstrate practical skills in Power BI, DAX, data modelling, and data storytelling
-
+---
 
 <h3>❓ Business Questions Answered</h3>
 
-How is the college performing overall in terms of pass rates and completion?
+<ul>
+  <li>How is the college performing overall in terms of pass rates and completion?</li>
+  <li>Are student outcomes improving or declining year-on-year?</li>
+  <li>What relationship exists between attendance and academic success?</li>
+  <li>Which courses or departments are driving success, and which present risk?</li>
+  <li>Where should leadership focus intervention efforts to improve retention?</li>
+  <li>How can data be used to identify early warning signs of student withdrawal?</li>
+</ul>
 
-Are student outcomes improving or declining year-on-year?
+---
 
-What relationship exists between attendance and academic success?
+<h3>🗂️ Data Model</h3>
 
-Which courses or departments are driving success, and which present risk?
-
-Where should leadership focus intervention efforts to improve retention?
-
-How can data be used to identify early warning signs of withdrawal?
-
-<h3>Data Model</h3>
 <img src="Data_Model.png" width="400">
-<p>Originally, the data consisted of a many-to-many relationship between the students table and the courses table. I created a bridging table to separate the two into one-to-many relationships, reducing ambiguity and ensuring all data is filtered correctly</p>
 
-<h3>📊 Dashboard Structure & Narrative Flow</h3>
-Page 1 — Overview
-
-Purpose:
-Provide a high-level snapshot of overall student success.
-
-Key Features:
-
-KPI cards:
-
-Pass Rate
-
-Average Attendance
-
-Average Test Score
-
-Withdrawal Rate
-
-Completion Rate
-
-Total Students
-
-Monthly pass rate trend line as the primary narrative anchor
-
-Pass rate by department bar chart
-
-Student status distribution (Withdrawn vs Completed vs Active) using a donut chart
-
-Dynamic year slicer
-
-<img src="dashboard/Overview_Slicers.png" width="800">
-*Overview Page with dynamic slicer panel
 <p>
-  
+The original dataset contained a <strong>many-to-many relationship</strong> between students and courses. A <strong>bridging table</strong> was introduced to convert this into two one-to-many relationships, reducing ambiguity and ensuring accurate filtering and aggregation across the model.
 </p>
 
-<h3>Page 2 — Student Engagement & Attendance</h3>
+---
 
-Purpose:
-Explain why success rates look the way they do by analysing engagement patterns.
+<h3>📊 Dashboard Structure & Narrative Flow</h3>
 
-Analysis Includes:
+<h4>Page 1 — Overview</h4>
 
-Overall attendance rate
+<p><strong>Purpose:</strong><br>
+Provide a high-level snapshot of overall student success and institutional performance.</p>
 
-Identification of low-attendance students (<85%)
+<p><strong>Key features:</strong></p>
+<ul>
+  <li>KPI cards: Pass Rate, Average Attendance, Average Test Score, Withdrawal Rate, Completion Rate, Total Students</li>
+  <li>Monthly pass rate trend line as the primary narrative anchor</li>
+  <li>Pass rate by department bar chart</li>
+  <li>Student status distribution (Withdrawn vs Completed vs Active)</li>
+  <li>Dynamic year slicer</li>
+</ul>
 
-Attendance trends across the academic year
+<img src="dashboard/Overview_Slicers.png" width="800">
+<p><em>Overview page with dynamic slicer panel</em></p>
 
-Relationship between attendance and performance
+---
 
-Department-level attendance comparisons
+<h4>Page 2 — Student Engagement & Attendance</h4>
+
+<p><strong>Purpose:</strong><br>
+Explain why performance outcomes look the way they do by analysing student engagement patterns.</p>
+
+<p><strong>Analysis includes:</strong></p>
+<ul>
+  <li>Overall attendance rate and trends across the academic year</li>
+  <li>Identification of low-attendance students (&lt;85%)</li>
+  <li>Relationship between attendance and academic performance</li>
+  <li>Department-level attendance comparisons</li>
+</ul>
 
 <img src="dashboard/Student_Engagement.png" width="800">
 
-<h3>Page 3 — Performance, Achievement & Withdrawals</h3>
+---
 
-Purpose:
-Drill deeper into performance outcomes and identify withdrawal drivers.
+<h4>Page 3 — Performance, Achievement & Withdrawals</h4>
 
-Analysis Includes:
+<p><strong>Purpose:</strong><br>
+Drill deeper into academic outcomes and identify key withdrawal drivers.</p>
 
-Pass rates and average test scores by department
-
-Comparison of high vs low performers
-
-Withdrawal and completion rates by course
-
-Funnel-style view of the student journey:
-
-Enrolled → Active → Completed / Withdrawn
+<p><strong>Analysis includes:</strong></p>
+<ul>
+  <li>Pass rates and average test scores by department</li>
+  <li>Comparison of high vs low performers</li>
+  <li>Withdrawal and completion rates by course</li>
+  <li>Funnel-style view of the student journey: Enrolled → Active → Completed / Withdrawn</li>
+</ul>
 
 <img src="dashboard/Performance.png" width="800">
 
-<h3>Page 4 — Insights & Recommendations</h3>
+---
 
-Purpose:
-Translate analysis into clear, actionable insights for decision-makers.
+<h4>Page 4 — Insights & Recommendations</h4>
 
-Includes:
+<p><strong>Purpose:</strong><br>
+Translate analytical findings into clear, actionable insights for decision-makers.</p>
 
-KPI trend summary
-
-Key success drivers
-
-Identified risks
-
-Data-backed recommendations
-
-Final comparison of early vs late academic year trends
+<p><strong>Includes:</strong></p>
+<ul>
+  <li>KPI trend summary</li>
+  <li>Key success drivers</li>
+  <li>Identified risks and areas of concern</li>
+  <li>Data-backed recommendations</li>
+  <li>Comparison of early vs late academic year trends</li>
+</ul>
 
 <img src="dashboard/Insights.png" width="800">
 
-
+---
 
 <h3>🔍 Key Insights Discovered</h3>
-Success Drivers
 
-Pass rate increased by 2.4% from 2024 to 2025, indicating encouraging progress in academic outcomes.
+<p><strong>Success drivers:</strong></p>
+<ul>
+  <li>Pass rates increased by <strong>2.4%</strong> from 2024 to 2025, indicating improving academic outcomes</li>
+  <li>Attendance rose modestly year-on-year, reinforcing its role as a key performance driver</li>
+  <li>Overall student numbers remained stable despite mixed performance trends</li>
+  <li>Certain subjects maintained steady attendance, highlighting pockets of strength</li>
+</ul>
 
-Attendance rose modestly year-on-year, supporting improvements in pass rates and reinforcing attendance as a success driver.
+<p><strong>Risks & areas of concern:</strong></p>
+<ul>
+  <li>Average test scores declined compared to 2024, suggesting potential knowledge retention or assessment readiness gaps</li>
+  <li>Completion rates fell while withdrawal rates increased, indicating rising attrition risk</li>
+  <li>The Data Analytics course declined from the highest to the lowest pass rate, driven by reduced attendance</li>
+  <li>Attendance challenges persist across multiple courses, negatively impacting outcomes</li>
+</ul>
 
-Overall, student numbers remain significant, providing stability despite mixed performance trends.
-
-Certain subjects maintained steady attendance, highlighting pockets of strength and effective course delivery.
-
-Risks & Areas of Concern
-
-Average test scores declined compared to 2024, suggesting potential gaps in assessment readiness or knowledge retention.
-
-Completion rates fell while withdrawal rates increased, highlighting rising attrition and potential funding risk.
-
-The Data Analytics course dropped from the highest to the lowest pass rate, driven by reduced attendance despite a slight overall attendance increase.
-
-Attendance challenges persist across multiple courses, negatively impacting both performance and completion outcomes.
+---
 
 <h3>📌 Recommendations</h3>
 
-To address the mixed performance trends, focus should be placed on strengthening attendance and student engagement, particularly within the Data Analytics course, where reduced participation has directly contributed to declining pass rates.
+<p>
+To address the mixed performance trends, priority should be given to strengthening attendance and student engagement, particularly within the Data Analytics course, where reduced participation directly contributed to declining pass rates.
+</p>
 
-At the same time, targeted retention strategies are required to reduce withdrawals and stabilise student numbers. This may include early-intervention support for low-attendance students, improved engagement tracking, and course-level reviews where declines are most pronounced.
+<p>
+Targeted retention strategies are required to reduce withdrawals and stabilise student numbers. This includes early-intervention support for low-attendance students, improved engagement monitoring, and course-level reviews where declines are most pronounced.
+</p>
 
-Ongoing monitoring of pass rates, test scores, attendance, and completion rates will help identify early warning signs. Directing resources toward courses with sharper declines while reinforcing approaches used by stable, high-performing subjects will support a balanced and data-driven response to improving student success.
+<p>
+Ongoing monitoring of pass rates, attendance, test scores, and completion metrics will help identify early warning signs. Directing resources toward courses with sharper declines while reinforcing practices used by stable, high-performing subjects will support a balanced and data-driven improvement strategy.
+</p>
+
+---
 
 <h3>🛠 Tools & Skills Demonstrated</h3>
 
-Power BI
+<ul>
+  <li><strong>Power BI:</strong> interactive dashboards, slicers, and visual storytelling</li>
+  <li><strong>Data Modelling:</strong> star schema design and bridge tables</li>
+  <li><strong>DAX:</strong> KPIs, rates, percentages, and trend calculations</li>
+  <li><strong>Data Analysis:</strong> year-on-year comparison, performance benchmarking, retention analysis</li>
+  <li><strong>Data Storytelling:</strong> executive-focused narrative and insight-driven reporting</li>
+  <li><strong>Visual Design:</strong> consistent layout, hierarchy, and readability</li>
+</ul>
 
-Data modelling
-
-DAX measures (KPIs, rates, percentages)
-
-Interactive dashboards and slicers
-
-Data Analysis
-
-Trend and year-on-year analysis
-
-Performance benchmarking
-
-Funnel and retention analysis
-
-Data Storytelling
-
-Structured narrative using executive-focused reporting
-
-Visual Design
-
-Consistent branding and layout
-
-Clear hierarchy and readability
+<p><em>Project created by Sean Worrall as part of a data analytics portfolio to demonstrate business-focused reporting and decision-support using Power BI.</em></p>
